@@ -1,0 +1,58 @@
+# =========================
+# Python cache / compiled
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Logs / Training outputs
+# =========================
+runs/            # RL training logs (VERY IMPORTANT to ignore)
+*.log
+
+# =========================
+# Model checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# =========================
+# Jupyter Notebook checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code / IDE settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# YAML configs (optional)
+# =========================
+# Uncomment below if your parameters.yaml contains secrets
+# parameters.yaml
+
+# =========================
+# Misc
+# =========================
+*.zip
+*.tar
+*.gz
