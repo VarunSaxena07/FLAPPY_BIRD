@@ -59,8 +59,7 @@ FLAPPY_BIRD/
 Clone the repository and install dependencies:
 
 ```
-git clone https://github.com/VarunSaxena07/flappy-bird-dqn.git
-cd flappy-bird-dqn
+git clone https://github.com/VarunSaxena07/FLAPPY_BIRD
 pip install -r requirements.txt
 ```
 
